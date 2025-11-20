@@ -104,7 +104,7 @@ catalog:
   dayjs: ^1.11.13
   defu: ^6.1.4
   depcheck: ^1.4.7
-  diagram-js: ^12.8.1
+  diagram-js: ^15.4.0
   dotenv: ^16.6.1
   echarts: ^5.6.0
   element-plus: ^2.10.2
